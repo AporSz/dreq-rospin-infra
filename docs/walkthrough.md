@@ -258,7 +258,7 @@ Try *Live* in the app. It reads real satellite images from the public AWS archiv
 Ask your AI agent: *"Add a new region for my city."* It must add the region in `backend/app/regions.py` and create its sample data:
 
 ```bash
-MSYS_NO_PATHCONV=1 docker compose run --rm -v "$PWD/backend/app:/app/app" backend python -m app.export_sample <region-id>
+MSYS_NO_PATHCONV=1 docker compose run --rm --user "$(id -u):$(id -g)" -v "$PWD/backend/app:/app/app" backend python -m app.export_sample <region-id>
 ```
 
 (About 1 minute, needs internet.) Without sample data the test fails and CI blocks the deploy: this is the safety net working.
