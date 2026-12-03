@@ -1,7 +1,7 @@
 ROSPIN Space Talks - Cloud Automation and Deployment Workshop - Submission
 
 Team name:    Dr. Equator
-Team code:    ---
+Team code:    dreq
 Members:
   - Lucian Popescu, lucianpopescu688
   - Apor-Tamas Szakacs, AporSz
