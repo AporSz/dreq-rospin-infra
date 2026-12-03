@@ -1,0 +1,21 @@
+ROSPIN Space Talks - Cloud Automation and Deployment Workshop - Submission
+
+Team name:    Dr. Equator
+Team code:    dreq
+Members:
+  - Lucian Popescu, lucianpopescu688
+  - Apor-Tamas Szakacs, AporSz
+
+Apps repository:   https://github.com/AporSz/dreq-rospin-apps
+Infra repository:  https://github.com/AporSz/dreq-rospin-infra
+
+Live frontend:     https://rospin-ui-dreq-dev-7144.whitemeadow-0534d3b7.austriaeast.azurecontainerapps.io
+Live backend:      https://rospin-api-dreq-dev-7144.whitemeadow-0534d3b7.austriaeast.azurecontainerapps.io/docs
+
+Green runs:
+  terraform:  https://github.com/AporSz/dreq-rospin-infra/actions/runs/47188827286
+  backend:    https://github.com/AporSz/dreq-rospin-apps/actions/runs/47191488548
+  frontend:   https://github.com/AporSz/dreq-rospin-apps/actions/runs/47191488294
+
+What did your AI agent change? (one sentence)
+  Added Cluj-Napoca as a new location with Sentinel-2 NDVI sample data and urban map labeling.
